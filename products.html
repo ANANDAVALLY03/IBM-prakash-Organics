@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css">
+    <style>
+        /* Slideshow container */
+        .slideshow-container {
+            position: relative;
+            max-width: 100%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        /* Hide the images by default */
+        .slide {
+            display: none;
+            position: relative;
+        }
+
+        /* Fading animation */
+        .fade {
+            -webkit-animation-name: fade;
+            -webkit-animation-duration: 1.5s;
+            animation-name: fade;
+            animation-duration: 1.5s;
+        }
+
+        @-webkit-keyframes fade {
+            from {opacity: .4} 
+            to {opacity: 1}
+        }
+
+        @keyframes fade {
+            from {opacity: .4} 
+            to {opacity: 1}
+        }
+
+        /* Image and text overlay */
+        .slide img {
+            width: 100%;
+        }
+
+        .overlay {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: rgb(3, 3, 3);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Dishes section */
+        .dishes {
+            background-size: cover;
+            padding: 4rem 2rem;
+        }
+
+        .dishes .box-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+            gap: 1.5rem;
+        }
+
+        .dishes .box-container .box {
+            padding: 2.5rem;
+            background: #0e0d0d;
+            border-radius: .5rem;
+            border: .1rem solid rgba(0,0,0,.2);
+            box-shadow: var(--box-shadow);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .dishes .box-container .box:hover {
+            transform: translateY(-1rem);
+        }
+
+        .dishes .box-container .box img {
+            height: 17rem;
+            margin: 1rem 0;
+            border-radius: .5rem;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .dishes .box-container .box:hover img {
+            transform: scale(1.05);
+        }
+
+        .dishes .box-container .box h3 {
+            color: var(--black);
+            font-size: 1.5rem;
+        }
+
+        .dishes .box-container .box .stars {
+            padding: 1rem 0;
+        }
+
+        .dishes .box-container .box .stars i {
+            font-size: 1.5rem;
+            color: var(--green);
+        }
+
+        .dishes .box-container .box span {
+            color: var(--green);
+            font-weight: bolder;
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="store-name">Prakash Organic Store</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="slideshow-container">
+        <div class="slide fade">
+            <img src="veggies1.webp" alt="Image 1">
+            <div class="overlay">
+                <h2>Fresh Organic Vegetables</h2>
+                <p>Discover the best organic produce.</p>
+            </div>
+        </div>
+        <div class="slide fade">
+            <img src="veggies2.jpg" alt="Image 2">
+            <div class="overlay">
+                <h2>Healthy and Natural</h2>
+                <p>Eat healthy, live healthy.</p>
+            </div>
+        </div>
+        <div class="slide fade">
+            <img src="veggies3.jpeg" alt="Image 3">
+            <div class="overlay">
+                <h2>Farm Fresh</h2>
+                <p>Fresh from our farm to your table.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="dishes" id="dishes">
+        <center>
+            <h2 class="heading"> Best Sellers! </h2>
+            <h1>The products page is designed to showcase a variety of items, providing detailed information about each product to help users make informed purchasing decisions. This page includes a visually appealing layout with images, descriptions, prices, and ratings for each product.</h1>
+        </center>
+
+        <div class="box-container">
+            <div class="box">
+                <img src="https://media.post.rvohealth.io/wp-content/uploads/2020/09/AN313-Tomatoes-732x549-Thumb.jpg" alt="">
+                <h3>Freshly picked Tomatoes</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.60/kg</span>
+            </div>
+
+            <div class="box">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2022/1/MS/CC/LJ/144447555/potato-1-500x500.jpg" alt="">
+                <h3>Potatoes</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.55/kg</span>
+            </div>
+
+            <div class="box">
+                <img src="https://www.greendna.in/cdn/shop/products/Spinach43_715x.jpg?v=1602165575" alt="">
+                <h3>Spinach</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.30/bunch</span>
+            </div>
+
+            <div class="box">
+                <img src="https://img.myloview.com/stickers/close-up-view-group-of-fresh-organic-raw-ripe-eggplant-or-brinjal-on-display-at-vegetable-stall-of-local-market-700-245180174.jpg" alt="">
+                <h3>Brinjal</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.40/kg</span>
+            </div>
+
+            <div class="box">
+                <img src="https://www.trustbasket.com/cdn/shop/articles/Bittergourd.webp?v=1687165171" alt="">
+                <h3>bottle guard</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.75/kg</span>
+            </div>
+
+            <div class="box">
+                <img src="https://www.yates.com.au/media/plants/vegetable/pr-tn-vege-beetroot.jpg" alt="">
+                <h3>Beetroot</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>Rs.35/kg</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="content">
+        <center>
+        <h2>Organic Farming</h2>
+        <p>Prakash Organic Store promotes Organic farming is an agricultural method that emphasizes environmental sustainability, biodiversity, and the health of ecosystems. Unlike conventional farming, organic farming avoids the use of synthetic chemicals and genetically modified organisms (GMOs).</p></center>
+    </div>
+
+    <div class="mylink">
+        <a href="index.html">Visit our main website</a>
+    </div>
+
+    <footer style="font-size: 1em;">
+        <p><center>&copy; 2023 Prakash Organic Store. All rights reserved.</center></p>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("slide");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}    
+            slides[slideIndex-1].style.display = "block";  
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+    </script>
+</body>
+</html>

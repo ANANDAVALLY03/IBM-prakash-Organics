@@ -1,0 +1,509 @@
+/* * {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  background-color: #232323;
+  color: #fff;
+  font-family: Calibri, sans-serif;
+  overflow: hidden;
+}
+header {
+  background: #2ecc71;
+  color: rgb(9, 3, 3);
+  padding: 20px 0;
+  text-align: center;
+  position: relative;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.store-name {
+  font-size: 3em;
+  animation: fadeIn 3s ease-in-out, slideIn 3s ease-in-out;
+}
+
+.slideshow-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+}
+
+.slide img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.fade {
+  animation: fade 5s infinite;
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  33.33% { opacity: 1; }
+  66.66% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.center {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+  position: relative;
+}
+
+p {
+  width: 70%;
+  font-size: 30px;
+}
+
+.char {
+  font-size: 40px;
+  height: 40px;
+  animation: an 3s ease-out 1 both;
+  display: inline-block;
+}
+
+@keyframes an {
+  from {
+      opacity: 0;
+      transform: perspective(500px) translate3d(-35px, -40px, -150px) rotate3d(1, -1, 0, 35deg);
+  }
+  to {
+      opacity: 1;
+      transform: perspective(500px) translate3d(0, 0, 0);
+  }
+}
+
+.mylink {
+  position: absolute;
+  z-index: 150;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  text-align: right;
+  padding: .6rem;
+}
+
+.mylink a {
+  font-family: Calibri;
+  color: #fff;
+  border-bottom: 1px solid #fff;
+  opacity: .5;
+  transition: opacity .3s;
+  text-decoration: none;
+}
+
+.mylink a:hover {
+  opacity: 1;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+    }
+    to {
+        transform: translateY(0);
+    }
+} */
+
+
+/* * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #232323;
+  color: #fff;
+  font-family: Calibri, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  background: #2ecc71;
+  color: rgb(9, 3, 3);
+  padding: 20px 0;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.store-name {
+  font-size: 3em;
+  animation: fadeIn 3s ease-in-out, slideIn 3s ease-in-out;
+}
+
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+}
+
+.slide img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.fade {
+  animation: fade 15s infinite;
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  33.33% { opacity: 1; }
+  66.66% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.center {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  padding: 2rem;
+}
+
+p {
+  width: 70%;
+  font-size: 30px;
+}
+
+.char {
+  font-size: 40px;
+  height: 40px;
+  animation: an 3s ease-out 1 both;
+  display: inline-block;
+}
+
+@keyframes an {
+  from {
+    opacity: 0;
+    transform: perspective(500px) translate3d(-35px, -40px, -150px) rotate3d(1, -1, 0, 35deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(500px) translate3d(0, 0, 0);
+  }
+}
+
+.mylink {
+  position: absolute;
+  z-index: 150;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  text-align: right;
+  padding: .6rem;
+}
+
+.mylink a {
+  font-family: Calibri;
+  color: #fff;
+  border-bottom: 1px solid #fff;
+  opacity: .5;
+  transition: opacity .3s;
+  text-decoration: none;
+}
+
+.mylink a:hover {
+  opacity: 1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Added section for content below the slideshow */
+/* .content {
+  padding: 2rem;
+}
+
+.content h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+}
+
+.content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  text-align: center;
+} */ 
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #232323;
+  color: #fff;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  background: #43835e;
+  color: rgb(9, 3, 3);
+  padding: 20px 0;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.store-name {
+  font-size: 3em;
+  animation: fadeIn 3s ease-in-out, slideIn 3s ease-in-out;
+}
+
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+}
+
+.slide img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.slide .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.fade {
+  animation: fade 15s infinite;
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  33.33% { opacity: 1; }
+  66.66% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.center {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  padding: 2rem;
+}
+
+p {
+  width: auto;
+  font-size: 25px;
+}
+
+.char {
+  font-size: 40px;
+  height: 40px;
+  animation: an 3s ease-out 1 both;
+  display: inline-block;
+}
+
+@keyframes an {
+  from {
+    opacity: 0;
+    transform: perspective(500px) translate3d(-35px, -40px, -150px) rotate3d(1, -1, 0, 35deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(500px) translate3d(0, 0, 0);
+  }
+}
+
+.mylink {
+  position: absolute;
+  z-index: 150;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  text-align: right;
+  padding: .6rem;
+}
+
+.mylink a {
+  font-family: Calibri;
+  color: #fff;
+  border-bottom: 1px solid #fff;
+  opacity: .5;
+  transition: opacity .3s;
+  text-decoration: none;
+}
+
+.mylink a:hover {
+  opacity: 1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Added section for content below the slideshow */
+.content {
+  padding: 2rem;
+}
+
+.content h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+}
+
+.content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
